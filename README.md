@@ -1,8 +1,12 @@
 # Overpull Calculator
 
-ZeroFlagLabs | Windows desktop application | v2.0.2
+ZeroFlagLabs | Windows desktop application | v2.0.3
 
 Estimates the allowable axial overpull of a uniform annular cross-section. Version 2.0.0 modernises the original v1.0/v1.1 interface without changing its calculation engine.
+
+## v2.0.3 dialogue colour maintenance
+
+Application-owned dialogues now use the approved pale blue-grey background, white content panels and matching blue tab palette. Existing geometry, controls, calculation methods and reference data are unchanged.
 
 ## v2.0.2 dialogue consistency maintenance
 
